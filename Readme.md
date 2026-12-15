@@ -1,62 +1,31 @@
-# Lighthouse (Unity) – Modular Match-3 Engine
+# Lighthouse · Match-3 for Unity
 
-A modular, testable, and extensible Match-3 engine for Unity. This repository contains a cleanly layered implementation with a deterministic simulation core, an event-driven application layer, and a minimal presentation to get you playing quickly.
+**Follow one swap from player input to a chain reaction.** Lighthouse is a Unity sample with a seeded tile board, animated swaps and a tower defense prototype. Clearing tiles earns energy in their color. You can change the board rules separately from the visuals.
 
-## Highlights
+**[Try the sample](#try-the-sample)** · [How the simulation works](Docs/architecture.md) · [Tower defense setup](Docs/td_setup.md)
 
-- Engine-first, modular architecture (Domain, Application, Infrastructure, Presentation)
-- Deterministic simulation with seed support
-- Strategy-based MatchFinder, MoveValidator, Gravity, Spawner
-- EventBus for decoupled UI/VFX/Analytics
-- Minimal visual layer: AnimatedBoardView, click-to-swap Input, CameraFit2D
+<a href="https://buymeacoffee.com/fernandosluz"><img src=".github/buy-me-a-coffee.png" alt="Buy Me a Coffee" width="154" align="middle"></a>
 
-## Quickstart
+![The purple tile trades places with the yellow tile above it. Three yellow tiles clear horizontally, then three red tiles line up vertically.](Docs/first-move.svg)
 
-1) Open the project in Unity 2022+.
+*One legal opening move on seed 12345.* The diagram uses different shapes for each color. The sample scene uses its own sprites.
 
-2) Create a level configuration:
-- Right-click in Project window → Create → Lighthouse → LevelDef
-- Adjust `Width`, `Height`, `Seed`, and `Colors` (the 5 presets are fine)
+## Try the sample
 
-3) Create a scene setup:
-- Add an empty GameObject named `Runner` and attach `SimulationRunner`
-- Assign your newly created `LevelDef` to `SimulationRunner.Level`
-- Add a GameObject `BoardView` with `AnimatedBoardView` and assign `Runner`
-- Assign `TransitionConfig` and set 5 Sprites in `AnimatedBoardView` (Red, Blue, Green, Yellow, Purple)
-- Add `SimpleClickInput` to any GameObject and assign `Runner`
-- Add `CameraFit2D` to the Main Camera and assign `Runner` and `BoardView`
+1. Open this repository as a Unity project. [The project file](ProjectSettings/ProjectVersion.txt) specifies **Unity 2022.3.17f1**.
+2. Open [test_scene.unity](Assets/_scenes/test_scene.unity) in the editor and press **Play**. Leave the [sample level](Assets/Resources/ScriptableObjects/Levels/Match3Config_1.asset) at six columns, five rows and seed `12345`.
+3. In the **third column from the left**, click the middle purple tile, then the yellow tile directly above it. Three yellow tiles clear on the middle row. Gravity creates a second match of three red tiles in the second column.
+4. Change the seed and play again to explore a different opening board. Restore the original seed to reproduce the example.
 
-4) (Optional) Event tracing:
-- Add `DebugEventTracer` to any GameObject and assign `Runner`
-- Observe ordered event logs in Console: level_start, move_attempted, cascade_end, etc.
+## Where to change the rules
 
-5) Press Play and click two tiles to swap.
+- [SimulationRunner](Assets/_scripts/Match3/Tools/SimulationRunner.cs) creates the board, fills it from the seed and resolves any matches before the first move.
+- [AdjacentSwapValidator](Assets/_scripts/Match3/Domain/MoveValidator/AdjacentSwapValidator.cs) checks a proposed swap. [ResolverPipeline](Assets/_scripts/Match3/Domain/Resolver/ResolverPipeline.cs) removes matches, applies gravity and refills until the board settles.
+- [MagicEnergySystem](Assets/_scripts/Match3/Application/Systems/MagicEnergySystem.cs) adds one unit per cleared tile. [TowerDefenseIntegration](Assets/_scripts/TowerDefense/Application/Integration/TowerDefenseIntegration.cs) can spend that energy to damage enemies.
+- [AnimatedBoardView](Assets/_scripts/Match3/Presentation/Views/AnimatedBoardView.cs) draws the changes. [SimpleClickInput](Assets/_scripts/Match3/Presentation/Input/SimpleClickInput.cs) handles the two clicks.
 
-## Project Structure (selected)
+## Build another scene
 
-```
-Assets/_scripts/Core/
-  Domain/          // Board, Tile, MatchFinder, MoveValidator, Resolver, Spawner
-  Application/     // CommandBus, EventBus, TurnManager
-  Infrastructure/  // Telemetry, RNG
-  Presentation/    // Views, Input, Camera
-  Configs/         // LevelDef, SpawnerConfig
-  Tools/           // SimulationRunner, DebugEventTracer
-```
+Follow the [scene setup guide](Docs/usage.md) to create your own level, wire the runner to the board and fit the camera. See the [configuration guide](Docs/configs.md) for the available assets, [events and telemetry](Docs/events.md) for debugging and the [documentation index](Docs/README.md) for the other components.
 
-## Documentation
-
-Start with the docs index for details, diagrams, and extensibility notes:
-
-- Docs/README: high-level overview and links to all sections
-- Docs/architecture: layers, responsibilities, and flow
-- Docs/usage: how to wire a scene and play
-- Docs/domain, Docs/application, Docs/infrastructure, Docs/presentation
-
-See `Docs/` folder for the full documentation set.
-
-## Roadmap (short)
-
-- Power-ups and cascades enhancements
-- Declarative RuleEngine and Objectives
-- Telemetry v2 and editor tooling
+The [roadmap](Docs/roadmap.md) lists planned extensions.

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="390" viewBox="0 0 1080 390" role="img" aria-labelledby="title desc">
+  <title id="title">Lighthouse · opening move on seed 12345</title>
+  <desc id="desc">Swap the purple diamond in column three with the yellow star above it. A row of three stars clears. Three red hexagons fall into a vertical match in column two.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#192643"/><stop offset="1" stop-color="#0c1022"/>
+    </linearGradient>
+    <g id="R">
+      <path fill="#fa636c" d="M-9-15H9L18 0 9 15H-9L-18 0Z"/>
+      <path fill="#ffa39a" d="M-9-15H9L5-8H-5L-10 0H-18Z"/>
+      <path fill="#ca344e" d="M18 0 9 15H-9L-5 8H5L10 0Z"/>
+    </g>
+    <g id="Y">
+      <path fill="#ffcc46" d="m0-19 5.7 11.7 13 1.9-9.4 9.1 2.3 13L0 10l-11.6 6.7 2.3-13-9.4-9.1 13-1.9Z"/>
+      <path fill="#fff3a6" d="M0-19V0l-18.7-5.4 13-1.9Z"/>
+    </g>
+    <g id="P">
+      <path fill="#ba86ff" d="M0-19 18 0 0 19-18 0Z"/>
+      <path fill="#e8ceff" d="M0-19 18 0 0-7-18 0Z"/>
+      <path fill="#8857ee" d="M0 19 18 0 0 7-18 0Z"/>
+    </g>
+    <g id="G">
+      <rect x="-15" y="-15" width="30" height="30" rx="8" fill="#45d5a5"/>
+      <path d="M-10-3V-6Q-10-10-6-10H4" fill="none" stroke="#adffcf" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="B">
+      <circle r="16" fill="#449aff"/>
+      <path d="M-10 0A10 10 0 0 1 0-10" fill="none" stroke="#bce8ff" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <path id="arrow" d="M-18 0H16M5-11 16 0 5 11" fill="none" stroke="#8098bd" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  </defs>
+  <rect width="1080" height="390" rx="26" fill="url(#sky)"/>
+  <use xlink:href="#arrow" x="365" y="197"/>
+  <use xlink:href="#arrow" x="715" y="197"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g transform="translate(190 197)">
+      <text y="-145" font-weight="700" font-size="30" fill="#ffffff">Swap</text>
+      <rect x="-149" y="-125" width="298" height="250" rx="17" fill="#0a1123" stroke="#354460" stroke-width="2"/>
+      <rect x="-45" y="-68" width="44" height="90" rx="12" stroke="#c8b6ff" fill="#c8b6ff" fill-opacity=".09" stroke-width="3"/>
+      <use xlink:href="#R" x="-115" y="-92" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="-92" opacity=".70"/>
+      <use xlink:href="#G" x="-23" y="-92" opacity=".70"/>
+      <use xlink:href="#R" x="23" y="-92" opacity=".70"/>
+      <use xlink:href="#P" x="69" y="-92" opacity=".70"/>
+      <use xlink:href="#Y" x="115" y="-92" opacity=".70"/>
+      <use xlink:href="#B" x="-115" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="-46" opacity=".70"/>
+      <use xlink:href="#Y" x="-23" y="-46"/>
+      <use xlink:href="#R" x="23" y="-46" opacity=".70"/>
+      <use xlink:href="#Y" x="69" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="-46" opacity=".70"/>
+      <use xlink:href="#Y" x="-115" y="0" opacity=".70"/>
+      <use xlink:href="#Y" x="-69" y="0" opacity=".70"/>
+      <use xlink:href="#P" x="-23" y="0"/>
+      <use xlink:href="#G" x="23" y="0" opacity=".70"/>
+      <use xlink:href="#R" x="69" y="0" opacity=".70"/>
+      <use xlink:href="#P" x="115" y="0" opacity=".70"/>
+      <use xlink:href="#P" x="-115" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="-23" y="46" opacity=".70"/>
+      <use xlink:href="#G" x="23" y="46" opacity=".70"/>
+      <use xlink:href="#P" x="69" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="46" opacity=".70"/>
+      <use xlink:href="#B" x="-115" y="92" opacity=".70"/>
+      <use xlink:href="#G" x="-69" y="92" opacity=".70"/>
+      <use xlink:href="#B" x="-23" y="92" opacity=".70"/>
+      <use xlink:href="#Y" x="23" y="92" opacity=".70"/>
+      <use xlink:href="#B" x="69" y="92" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="92" opacity=".70"/>
+      <path d="M9-34V-12M3-28 9-34 15-28M3-18 9-12 15-18" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <text y="165" fill="#c8b6ff" font-size="23">Purple and yellow</text>
+    </g>
+    <g transform="translate(540 197)">
+      <text y="-145" font-weight="700" font-size="30" fill="#ffffff">Match</text>
+      <rect x="-149" y="-125" width="298" height="250" rx="17" fill="#0a1123" stroke="#354460" stroke-width="2"/>
+      <rect x="-137" y="-22" width="136" height="44" rx="12" stroke="#ffdb6a" fill="#ffdb6a" fill-opacity=".09" stroke-width="3"/>
+      <use xlink:href="#R" x="-115" y="-92" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="-92" opacity=".70"/>
+      <use xlink:href="#G" x="-23" y="-92" opacity=".70"/>
+      <use xlink:href="#R" x="23" y="-92" opacity=".70"/>
+      <use xlink:href="#P" x="69" y="-92" opacity=".70"/>
+      <use xlink:href="#Y" x="115" y="-92" opacity=".70"/>
+      <use xlink:href="#B" x="-115" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="-46" opacity=".70"/>
+      <use xlink:href="#P" x="-23" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="23" y="-46" opacity=".70"/>
+      <use xlink:href="#Y" x="69" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="-46" opacity=".70"/>
+      <use xlink:href="#Y" x="-115" y="0"/>
+      <use xlink:href="#Y" x="-69" y="0"/>
+      <use xlink:href="#Y" x="-23" y="0"/>
+      <use xlink:href="#G" x="23" y="0" opacity=".70"/>
+      <use xlink:href="#R" x="69" y="0" opacity=".70"/>
+      <use xlink:href="#P" x="115" y="0" opacity=".70"/>
+      <use xlink:href="#P" x="-115" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="-23" y="46" opacity=".70"/>
+      <use xlink:href="#G" x="23" y="46" opacity=".70"/>
+      <use xlink:href="#P" x="69" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="46" opacity=".70"/>
+      <use xlink:href="#B" x="-115" y="92" opacity=".70"/>
+      <use xlink:href="#G" x="-69" y="92" opacity=".70"/>
+      <use xlink:href="#B" x="-23" y="92" opacity=".70"/>
+      <use xlink:href="#Y" x="23" y="92" opacity=".70"/>
+      <use xlink:href="#B" x="69" y="92" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="92" opacity=".70"/>
+      <text y="165" fill="#ffdb6a" font-size="23">Clear three stars</text>
+    </g>
+    <g transform="translate(890 197)">
+      <text y="-145" font-weight="700" font-size="30" fill="#ffffff">Cascade</text>
+      <rect x="-149" y="-125" width="298" height="250" rx="17" fill="#0a1123" stroke="#354460" stroke-width="2"/>
+      <rect x="-91" y="-68" width="44" height="136" rx="12" stroke="#ff9099" fill="#ff9099" fill-opacity=".09" stroke-width="3"/>
+      <use xlink:href="#B" x="-115" y="-92" opacity=".70"/>
+      <use xlink:href="#G" x="-69" y="-92" opacity=".70"/>
+      <use xlink:href="#Y" x="-23" y="-92" opacity=".70"/>
+      <use xlink:href="#R" x="23" y="-92" opacity=".70"/>
+      <use xlink:href="#P" x="69" y="-92" opacity=".70"/>
+      <use xlink:href="#Y" x="115" y="-92" opacity=".70"/>
+      <use xlink:href="#R" x="-115" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="-46"/>
+      <use xlink:href="#G" x="-23" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="23" y="-46" opacity=".70"/>
+      <use xlink:href="#Y" x="69" y="-46" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="-46" opacity=".70"/>
+      <use xlink:href="#B" x="-115" y="0" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="0"/>
+      <use xlink:href="#P" x="-23" y="0" opacity=".70"/>
+      <use xlink:href="#G" x="23" y="0" opacity=".70"/>
+      <use xlink:href="#R" x="69" y="0" opacity=".70"/>
+      <use xlink:href="#P" x="115" y="0" opacity=".70"/>
+      <use xlink:href="#P" x="-115" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="-69" y="46"/>
+      <use xlink:href="#R" x="-23" y="46" opacity=".70"/>
+      <use xlink:href="#G" x="23" y="46" opacity=".70"/>
+      <use xlink:href="#P" x="69" y="46" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="46" opacity=".70"/>
+      <use xlink:href="#B" x="-115" y="92" opacity=".70"/>
+      <use xlink:href="#G" x="-69" y="92" opacity=".70"/>
+      <use xlink:href="#B" x="-23" y="92" opacity=".70"/>
+      <use xlink:href="#Y" x="23" y="92" opacity=".70"/>
+      <use xlink:href="#B" x="69" y="92" opacity=".70"/>
+      <use xlink:href="#R" x="115" y="92" opacity=".70"/>
+      <text y="165" fill="#ff9099" font-size="23">Clear three hexagons</text>
+    </g>
+  </g>
+</svg>
